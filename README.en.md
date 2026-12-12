@@ -48,7 +48,7 @@ make app      # builds build/Colab ComfyUI.app
 make dist     # builds the dmg and its checksum under dist/
 ```
 
-Building, testing and packaging all go through `make`. Development rules are in [AGENTS.md](AGENTS.md).
+Building, testing and packaging all go through `make`.
 
 ## License
 
