@@ -48,7 +48,7 @@ make app      # 生成 build/Colab ComfyUI.app
 make dist     # 生成 dist/ 下的 dmg 和校验文件
 ```
 
-编译、测试、打包都走 `make`。开发约定见 [AGENTS.md](AGENTS.md)。
+编译、测试、打包都走 `make`。
 
 ## 许可证
 
